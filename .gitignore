@@ -1,0 +1,13 @@
+# React Native
+node_modules/
+/android/
+/ios/Pods/
+*.log
+
+# Env
+.env
+
+# Misc
+*.swp
+.DS_Store
+.vscode/
