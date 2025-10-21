@@ -1,0 +1,16 @@
+{
+  "localeMap": {
+    "es": "es-ES",
+    "fr": "fr-FR",
+    "de": "de-DE",
+    "it": "it-IT",
+    "pt": "pt-BR",
+    "ru": "ru-RU",
+    "ja": "ja-JP",
+    "zh": "zh-CN",
+    "ko": "ko-KR",
+    "ar": "ar-SA",
+    "nl": "nl-NL",
+    "sv": "sv-SE"
+  }
+}
